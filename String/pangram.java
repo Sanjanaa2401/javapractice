@@ -4,10 +4,8 @@ public class pangram{
         str=str.toLowerCase();
         boolean[] visited=new boolean[26];
         int count=0;
-
         for(int i=0;i<str.length();i++){
             char ch=str.charAt(i);
-
             if(ch>='a' && ch<='z'){
                 if(visited[ch-'a']==false){
                     visited[ch-'a']=true;
@@ -15,7 +13,6 @@ public class pangram{
                 }
             }
         }
-
         if(count==26){
             System.out.println("Pangram");
         }

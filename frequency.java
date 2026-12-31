@@ -13,7 +13,7 @@ public class frequency{
                     count++;
                 }
             }
-            System.out.println(arr[i]+":"+count+" ");
+            System.out.println(arr[i]+":"+count);
 
             }
         }

@@ -1,0 +1,4 @@
+String s="Java";
+s=s.concat("Program");
+s=s+" Langusge";
+System.out.println("Length: "+s.length());

@@ -8,11 +8,11 @@ public class Armstrong {
         int temp = num;
         int count = 0;
         int sum = 0;
-        while (temp > 0) {
+        while(temp>0){
             count++;
-            temp = temp / 10;
+            temp=temp/10;
         }
-        temp = num;
+        temp=num;
         while (temp > 0) {
             int digit = temp % 10;
             int power = 1;
